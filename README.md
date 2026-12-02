@@ -2,6 +2,10 @@
 
 This node is based on the [ioBroker implementation from wolkeSoftware](https://github.com/wolkeSoftware/ioBroker.woso_mitsu_aircon_rac).
 
+**IMPORTANT**
+
+As of now, this project does not support the latest Smart M-Air firmware (Nov/Dec 2026). See [issue #22](https://github.com/Programie/node-red-aircon-rac-wf/issues/22) for details.
+
 ## Nodes
 
 Currently, there are two nodes available.
