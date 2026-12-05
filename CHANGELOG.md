@@ -3,6 +3,8 @@
 ## Unreleased
 
 * Detect automatically whether the aircon speaks HTTP or HTTPS, instead of requiring the protocol to be picked by hand (#17)
+* Fix setstat failing with result 2 on units with newer firmware (#22)
+  * Writes are now sent with the MAC address of the unit as operator ID (account management V2) if the firmware requires it, and the node registers itself with the unit (updateAccountInfo) and retries once if a write is rejected as not registered
 
 ## [1.2.0] - 2026-06-27
 
