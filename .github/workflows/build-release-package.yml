@@ -42,8 +42,12 @@ jobs:
           package-manager-cache: false
       - id: extract-release-notes
         uses: ffurrer2/extract-release-notes@v3
+      - name: Create npm package
+        run: npm pack
       - uses: softprops/action-gh-release@v3
         with:
           body: ${{ steps.extract-release-notes.outputs.release_notes }}
           prerelease: ${{ contains(github.ref, 'beta') }}
-      - run: npm publish ${{ contains(github.ref, 'beta') && '--tag beta' || '' }}
+          files: '*.tgz'
+      - name: Publish to npm
+        run: npm publish ${{ contains(github.ref, 'beta') && '--tag beta' || '' }}
