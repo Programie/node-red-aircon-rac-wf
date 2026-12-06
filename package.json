@@ -1,6 +1,6 @@
 {
   "name": "@programie/node-red-aircon-rac-wf",
-  "version": "1.3.0-beta1",
+  "version": "1.3.0",
   "author": {
     "name": "Programie",
     "email": "dev@selfcoders.com"

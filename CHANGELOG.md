@@ -1,6 +1,6 @@
 # Changelog
 
-## [1.3.0-beta1] - 2026-12-06
+## [1.3.0] - 2026-12-06
 
 * Detect automatically whether the aircon speaks HTTP or HTTPS, instead of requiring the protocol to be picked by hand (fixes #17, thanks to @blues-sechseck)
 * Fix setstat failing with result 2 on units with newer firmware (fixes #22)
