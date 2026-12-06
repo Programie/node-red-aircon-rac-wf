@@ -45,5 +45,5 @@ jobs:
       - uses: softprops/action-gh-release@v3
         with:
           body: ${{ steps.extract-release-notes.outputs.release_notes }}
-          prerelease: contains(github.ref, 'beta')
-      - run: npm publish
+          prerelease: ${{ contains(github.ref, 'beta') }}
+      - run: npm publish ${{ contains(github.ref, 'beta') && '--tag beta' || '' }}
